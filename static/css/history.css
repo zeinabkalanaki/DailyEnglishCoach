@@ -1,0 +1,20 @@
+/* History only: do not modify audio or vocabulary component spacing. */
+.st-key-history_archive .dh-heading{font-size:30px;font-weight:750;letter-spacing:-.8px;color:var(--ink,#202034);line-height:1.2}
+.st-key-history_archive .dh-subtitle{font-size:14px;color:var(--muted,#77758a);margin:5px 0 12px}
+.st-key-history_archive .dh-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:10px}
+.st-key-history_archive .dh-stat{background:white;border:1px solid #ebe8f1;border-radius:16px;padding:14px 18px;display:grid;gap:4px}
+.st-key-history_archive .dh-stat span{font-size:12px;color:#77758a}
+.st-key-history_archive .dh-stat strong{font-size:26px;color:#7138ed;line-height:1.2}
+.st-key-history_archive [class*="st-key-history_entry_"]{background:#fff;border:1px solid #ebe8f1;border-radius:16px;padding:12px 14px;box-sizing:border-box}
+.st-key-history_archive .dh-entry{display:flex;align-items:center;gap:14px;min-width:0}
+.st-key-history_archive .dh-date{flex:0 0 65px;background:#f1ebfd;border-radius:12px;padding:9px 4px;display:grid;gap:3px;text-align:center;color:#7138ed}
+.st-key-history_archive .dh-date strong{font-size:23px;line-height:1.1}
+.st-key-history_archive .dh-date span{font-size:10px;text-transform:uppercase}
+.st-key-history_archive .dh-copy{min-width:0;flex:1;display:grid;gap:5px}
+.st-key-history_archive .dh-en{font-size:14px;font-weight:650;color:#242133;overflow-wrap:anywhere}
+.st-key-history_archive .dh-fa{font:13px/1.8 Vazirmatn,Tahoma,sans-serif;text-align:right;overflow-wrap:anywhere;color:#59556a}
+.st-key-history_archive .dh-meta{font-size:11px;color:#77758a; padding: 10px;}
+.st-key-history_archive [class*="st-key-history_view_"] button{background:#f0e9fc;color:#7138ed;border:0;min-height:36px;font-size:13px}
+.st-key-history_archive [class*="st-key-history_delete_"] button{background:#fff;color:#b64747;border:1px solid #f1dede;min-height:36px;font-size:13px}
+.st-key-history_archive .dh-pagination{text-align:center;color:#77758a;font-size:12px}
+@media(max-width:600px){.st-key-history_archive .dh-stat{padding:10px}.st-key-history_archive .dh-stat strong{font-size:22px}.st-key-history_archive .dh-stats{gap:6px}.st-key-history_archive .dh-entry{gap:8px}}

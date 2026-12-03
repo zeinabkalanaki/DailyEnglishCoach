@@ -1,0 +1,28 @@
+/* Vocabulary library only. Shared cards and audio styles remain untouched. */
+.st-key-vocabulary_library .vl-heading{font-size:30px;font-weight:750;letter-spacing:-.8px;color:var(--ink,#202034);line-height:1.2}
+.st-key-vocabulary_library .vl-subtitle{font-size:14px;color:#77758a;margin:5px 0 12px}
+.st-key-vocabulary_library .vl-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:8px}
+.st-key-vocabulary_library .vl-stat{background:#fff;border:1px solid #ebe8f1;border-radius:16px;padding:12px 16px;display:grid;gap:4px}
+.st-key-vocabulary_library .vl-stat span{font-size:12px;color:#77758a}
+.st-key-vocabulary_library .vl-stat strong{font-size:26px;line-height:1.2;color:#7138ed}
+.st-key-vocabulary_library .vl-stat.idiom strong{color:#945b12}
+.st-key-vocabulary_library .vl-stat.phrasal_verb strong{color:#11765b}
+.st-key-vocabulary_library .st-key-library_list{background:#fff;border:1px solid #ebe8f1;border-radius:16px;padding:4px 14px;box-sizing:border-box}
+.st-key-vocabulary_library [class*="st-key-library_row_"]{padding:10px 0;border-bottom:1px solid #efedf4;min-width:0;box-sizing:border-box}
+.st-key-vocabulary_library [class*="st-key-library_row_"]:last-child{border-bottom:0}
+.st-key-vocabulary_library .vl-copy{display:grid;gap:3px;min-width:0}
+.st-key-vocabulary_library .vl-en{font-size:15px;font-weight:650;color:#242133;overflow-wrap:anywhere;text-align:left}
+.st-key-vocabulary_library .vl-fa{font:13px/1.7 Vazirmatn,Tahoma,sans-serif;color:#59556a;text-align:left;overflow-wrap:anywhere;margin: 10px;}
+.st-key-vocabulary_library .vl-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.st-key-vocabulary_library :is(.vl-category,.vl-level){font-size:11px;font-weight:600;line-height:1.5;border-radius:7px;padding:4px 8px;white-space:nowrap}
+.st-key-vocabulary_library .vl-category{background:#f0e9ff;color:#7138ed}
+.st-key-vocabulary_library .vl-category.idiom{background:#fff1df;color:#945b12}
+.st-key-vocabulary_library .vl-category.phrasal_verb{background:#e4f7ef;color:#11765b}
+.st-key-vocabulary_library .vl-level{background:#eef1f5;color:#50566b}
+.st-key-vocabulary_library [class*="st-key-library_view_"] button{min-height:36px;background:#f0e9fc;color:#7138ed;border:0;font-size:13px}
+.st-key-vocabulary_library .vl-pagination{text-align:center;color:#77758a;font-size:12px}
+.st-key-vocabulary_library [class*="st-key-mini_audio_library_list_"]{max-width:290px}
+.st-key-vocabulary_library [class*="st-key-mini_audio_library_list_"] [data-testid="stHorizontalBlock"]{flex-wrap:nowrap!important}
+.st-key-vocabulary_library [class*="st-key-mini_audio_library_list_"] [data-testid="stColumn"]:first-child{flex:1 1 0!important;min-width:0!important}
+.st-key-vocabulary_library [class*="st-key-mini_audio_library_list_"] [data-testid="stColumn"]:last-child{flex:0 0 36px!important;min-width:36px!important}
+@media(max-width:700px){.st-key-vocabulary_library .vl-stats{gap:6px}.st-key-vocabulary_library .vl-stat{padding:10px}.st-key-vocabulary_library .vl-stat strong{font-size:22px}.st-key-vocabulary_library [class*="st-key-library_row_"] > [data-testid="stHorizontalBlock"]{flex-wrap:wrap}.st-key-vocabulary_library [class*="st-key-library_row_"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]{flex:1 1 42%!important;min-width:0!important}}

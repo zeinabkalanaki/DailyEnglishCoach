@@ -1,0 +1,33 @@
+Copyright (c) 2026 Zeinab Kalanaki
+
+DailyEnglishCoach
+
+All rights reserved.
+
+The original source code and materials developed by Zeinab Kalanaki for the DailyEnglishCoach project are protected by applicable copyright laws.
+
+Public access to this repository does not constitute a grant of a general license to use, reproduce, modify, distribute, sublicense, sell, or commercially exploit the author's original work.
+
+Except as permitted by applicable law or the GitHub Terms of Service, such activities require prior written permission from the copyright holder.
+
+THIRD-PARTY COMPONENTS
+
+The following educational modules were originally developed by Dariush Tasdighi:
+
+- dt_lm.py
+- dt_ollama.py
+- dt_utility.py
+
+These modules are included with permission from their original author. The dt_ollama.py module has been adapted for this project.
+
+Ownership of the original third-party code remains with its respective copyright holder. No additional licensing rights to these modules are granted by this notice.
+
+The Vazirmatn font is licensed under the SIL Open Font License, Version 1.1. Its license is available at:
+
+static/fonts/OFL.txt
+
+Other third-party libraries and components remain subject to their respective licenses.
+
+DISCLAIMER
+
+This project is provided "AS IS", without warranty of any kind, express or implied, to the extent permitted by applicable law.
